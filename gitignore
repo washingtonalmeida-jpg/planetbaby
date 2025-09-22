@@ -1,0 +1,40 @@
+# Ignorar arquivos de log
+*.log
+
+# Ignorar diretórios de dependências
+node_modules/
+vendor/
+
+# Ignorar arquivos de sistema operacional
+.DS_Store
+thumbs.db
+
+# Ignorar arquivos de ambiente
+.env
+.env.*
+
+# Ignorar arquivos de dados temporários
+*.tmp
+*.bak
+
+# Ignorar arquivos de IDEs
+.idea/
+.vscode/
+
+# Ignorar arquivos de banco de dados
+*.sqlite
+*.db
+
+# Ignorar arquivos de imagem (se gerados)
+*.png
+*.jpg
+*.jpeg
+
+# Ignorar arquivos de modelo (se gerados)
+*.onnx
+*.pb
+
+# Ignorar arquivos de saída do sandbox
+sandbox.txt
+
+
